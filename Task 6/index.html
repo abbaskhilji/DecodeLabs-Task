@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+<body>
+    <div class="indepen">
+        <h1>HAPPY INDEPENDENCE DAY 2024</h1>
+        <p></p>
+      </div>
+      <div class="flag">
+        <img src="images/map.png" alt="flag" onmouseover="swapimg(event ,'over')" onmouseout="swapimg(event ,'out')" width="40vw"
+        height="320vh">
+    
+    
+      </div>
+      <div class="page">
+       <li>
+          <ol>
+         <p>1."Happy Independence Day! May we always stay united and celebrate the freedom and liberty we cherish."<p>
+       <p>2."Wishing you a joyous Independence Day! Let’s honor our nation's heroes and celebrate the freedom they fought
+            for."</p>
+         <p>3."Happy Independence Day! Let's remember and honor those who made our freedom possible. Enjoy the day with
+            pride and joy!"</p> 
+         <p>4."On this Independence Day, let's celebrate the spirit of freedom and the values that make our country great.
+            Have a fantastic day!"</p>
+       <p>5."May your Independence Day be filled with pride, joy, and a deep appreciation for the freedom we enjoy. Happy
+            4th of July!"</p></ol>
+        </li>
+      </div>
+      <script>
+        function swapimg(event, type) {
+          console.log(event);
+          if (type === 'over') {
+            event.target.src = 'images/independence.png'
+            
+    
+    
+          }
+          else {
+            event.target.src = 'images/map.png'
+    
+          }
+    
+        }
+    
+    
+    
+    
+    
+    
+    
+      </script>
+    
+
+    
+</body>
+</html>
